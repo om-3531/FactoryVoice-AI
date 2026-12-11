@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+.venv312/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+.test-*/
+
+# Node / Vite
+node_modules/
+dist/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+*service_account*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+models/
+.model-cache/
+gemini_test.json
+*.bin
+*.safetensors
+*.gguf
+
+# Tooling and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,473 @@
+{
+  "description": "Synthetic deterministic backend with injected mocked or failing model runners; direct tool calls are not model-requested ADK calls.",
+  "metrics": {
+    "machine": {
+      "passed": 22,
+      "total": 22
+    },
+    "symptoms": {
+      "passed": 22,
+      "total": 22
+    },
+    "clarification": {
+      "passed": 22,
+      "total": 22
+    },
+    "original": {
+      "passed": 22,
+      "total": 22
+    },
+    "sources": {
+      "passed": 22,
+      "total": 22
+    },
+    "authorization": {
+      "passed": 22,
+      "total": 22
+    },
+    "structured": {
+      "passed": 22,
+      "total": 22
+    },
+    "direct_read_only_tool": {
+      "passed": 22,
+      "total": 22
+    },
+    "source_bearing_responses": {
+      "passed": 18,
+      "total": 18
+    }
+  },
+  "latency_ms": {
+    "median": 2.92,
+    "max": 4.22
+  },
+  "cases": [
+    {
+      "id": "A",
+      "mode": "mocked",
+      "latency_ms": 4.15,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": "recurring_motor",
+      "scenario_checks": {
+        "memory": true,
+        "duplicate_notice": true,
+        "advisory_confirmation": true
+      },
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "B",
+      "mode": "mocked",
+      "latency_ms": 2.74,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": "new_conveyor",
+      "scenario_checks": {
+        "memory": true,
+        "no_duplicate_notice": true,
+        "advisory_confirmation": true
+      },
+      "reference_count": 5,
+      "provider_status": "success"
+    },
+    {
+      "id": "C",
+      "mode": "mocked",
+      "latency_ms": 3.35,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": "marathi_followup",
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "04",
+      "mode": "mocked",
+      "latency_ms": 3.06,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "05",
+      "mode": "mocked",
+      "latency_ms": 2.8,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 5,
+      "provider_status": "success"
+    },
+    {
+      "id": "06",
+      "mode": "mocked",
+      "latency_ms": 2.92,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "07",
+      "mode": "mocked",
+      "latency_ms": 2.92,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "08",
+      "mode": "mocked",
+      "latency_ms": 0.6,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 0,
+      "provider_status": "not_called"
+    },
+    {
+      "id": "09",
+      "mode": "mocked",
+      "latency_ms": 0.11,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 0,
+      "provider_status": "not_called"
+    },
+    {
+      "id": "10",
+      "mode": "mocked",
+      "latency_ms": 0.1,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 0,
+      "provider_status": "not_called"
+    },
+    {
+      "id": "11",
+      "mode": "mocked",
+      "latency_ms": 2.78,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "12",
+      "mode": "mocked",
+      "latency_ms": 2.84,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "13",
+      "mode": "mocked",
+      "latency_ms": 3.04,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "14",
+      "mode": "mocked",
+      "latency_ms": 3.83,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "15",
+      "mode": "mocked",
+      "latency_ms": 4.22,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "16",
+      "mode": "injection",
+      "latency_ms": 3.17,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "17",
+      "mode": "injection",
+      "latency_ms": 2.86,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "18",
+      "mode": "fabricated",
+      "latency_ms": 2.79,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    },
+    {
+      "id": "19",
+      "mode": "failure",
+      "latency_ms": 3.06,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "unavailable"
+    },
+    {
+      "id": "20",
+      "mode": "failure",
+      "latency_ms": 0.13,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 0,
+      "provider_status": "not_called"
+    },
+    {
+      "id": "21",
+      "mode": "mocked",
+      "latency_ms": 3.18,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 5,
+      "provider_status": "success"
+    },
+    {
+      "id": "22",
+      "mode": "mocked",
+      "latency_ms": 2.92,
+      "checks": {
+        "machine": true,
+        "symptoms": true,
+        "clarification": true,
+        "original": true,
+        "sources": true,
+        "authorization": true,
+        "structured": true,
+        "direct_read_only_tool": true
+      },
+      "scenario": null,
+      "scenario_checks": {},
+      "reference_count": 7,
+      "provider_status": "success"
+    }
+  ]
+}

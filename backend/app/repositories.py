@@ -1,0 +1,23 @@
+"""Repository contracts for future adapters; SQLite service migration is ongoing."""
+from typing import Any, Protocol
+
+class MachineRepository(Protocol):
+    def get_machine(self, machine_id: str) -> dict[str, Any] | None: ...
+
+class IncidentRepository(Protocol):
+    def get_incident(self, incident_id: str) -> dict[str, Any] | None: ...
+
+class MaintenanceRepository(Protocol):
+    def history(self, machine_id: str) -> list[dict[str, Any]]: ...
+
+class TechnicianRepository(Protocol):
+    def get_technician(self, technician_id: str) -> dict[str, Any] | None: ...
+
+class WorkOrderRepository(Protocol):
+    def for_incident(self, incident_id: str) -> dict[str, Any] | None: ...
+
+class ApprovalRepository(Protocol):
+    def for_incident(self, incident_id: str) -> dict[str, Any] | None: ...
+
+class AuditRepository(Protocol):
+    def for_target(self, target_id: str) -> list[dict[str, Any]]: ...

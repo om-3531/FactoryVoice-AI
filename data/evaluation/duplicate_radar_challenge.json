@@ -1,0 +1,14 @@
+[
+{"id":"c01","split":"held_out","language":"en","report":"There is no noise, but the motor is shaking","candidate":"vibration","machine":"same","status":"reported","expected":"active_duplicate","explanation":"Affirmed shaking despite negated noise."},
+{"id":"c02","split":"held_out","language":"en","report":"not hot but loud noise","candidate":"overheating","machine":"same","status":"reported","expected":"none","explanation":"Heat negated."},
+{"id":"c03","split":"held_out","language":"hi","report":"कंपन नहीं हो रहा है","candidate":"vibration","machine":"same","status":"reported","expected":"none","explanation":"Negated vibration."},
+{"id":"c04","split":"held_out","language":"mr","report":"मोटर गरम नाही","candidate":"overheating","machine":"same","status":"reported","expected":"none","explanation":"Negated heat."},
+{"id":"c05","split":"held_out","language":"transliterated","report":"bahut awaaz aa rahi hai","candidate":"noise","machine":"same","status":"reported","expected":"active_duplicate","explanation":"Transliterated noise."},
+{"id":"c06","split":"held_out","language":"transliterated","report":"bahut kampan hai","candidate":"vibration","machine":"same","status":"assigned","expected":"active_duplicate","explanation":"Transliterated vibration."},
+{"id":"c07","split":"held_out","language":"mixed","report":"tel leak हो रहा है","candidate":"oil leakage","machine":"same","status":"resolved","expected":"historical_pattern","explanation":"Past leak."},
+{"id":"c08","split":"held_out","language":"en","report":"possibly overheating","candidate":"overheating","machine":"same","status":"reported","expected":"none","explanation":"Uncertain heat is not affirmed."},
+{"id":"c09","split":"held_out","language":"hi","report":"मशीन बहुत गर्म है","candidate":"overheating","machine":"different","status":"reported","expected":"none","explanation":"Different machine."},
+{"id":"c10","split":"held_out","language":"mr","report":"यंत्र थांबले आहे","candidate":"stopped","machine":"same","status":"reported","expected":"active_duplicate","explanation":"Marathi stoppage."},
+{"id":"c11","split":"held_out","language":"en","report":"urgent smoke near machine","candidate":"overheating","machine":"same","status":"reported","expected":"none","explanation":"Smoke alone does not establish heat."},
+{"id":"c12","split":"held_out","language":"en","report":"oil leak and vibration","candidate":"vibration","machine":"same","status":"reported","expected":"active_duplicate","explanation":"One shared affirmed symptom."}
+]

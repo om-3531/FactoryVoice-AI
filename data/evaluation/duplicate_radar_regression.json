@@ -1,0 +1,112 @@
+{
+  "definition": "Positive means an active duplicate; historical patterns are negative for the binary metrics.",
+  "held_out": {
+    "count": 30,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": {
+      "tp": 19,
+      "fp": 0,
+      "fn": 0,
+      "tn": 11
+    },
+    "historical_expected": 3,
+    "historical_correct": 3
+  },
+  "tuning": {
+    "count": 10,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion_matrix": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "tn": 5
+    },
+    "historical_expected": 1,
+    "historical_correct": 1
+  },
+  "by_language": {
+    "en": {
+      "count": 10,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4
+      },
+      "historical_expected": 1,
+      "historical_correct": 1
+    },
+    "hi": {
+      "count": 7,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "tp": 5,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2
+      },
+      "historical_expected": 0,
+      "historical_correct": 0
+    },
+    "mixed": {
+      "count": 3,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 2
+      },
+      "historical_expected": 1,
+      "historical_correct": 1
+    },
+    "mr": {
+      "count": 7,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 3
+      },
+      "historical_expected": 1,
+      "historical_correct": 1
+    },
+    "transliterated": {
+      "count": 3,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "confusion_matrix": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      },
+      "historical_expected": 0,
+      "historical_correct": 0
+    }
+  },
+  "false_positives": [],
+  "false_negatives": []
+}

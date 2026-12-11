@@ -1,0 +1,41 @@
+id,split,language,report,candidate,machine,status,expected,explanation,predicted
+t01,tuning,en,motor overheating,motor hot,same,reported,active_duplicate,Same overheating symptom.,active_duplicate
+t02,tuning,hi,मोटर गर्म है,overheating,same,reported,active_duplicate,Hindi heat equivalent.,active_duplicate
+t03,tuning,mr,मोटर गरम आहे,overheating,same,resolved,historical_pattern,Past overheating.,historical_pattern
+t04,tuning,en,vibration,vibration,different,reported,none,Different machines.,none
+t05,tuning,en,motor vibration,oil leak,same,reported,none,Unrelated symptoms.,none
+t06,tuning,mixed,motor में आवाज है,noise,same,reported,active_duplicate,Mixed language noise.,active_duplicate
+t07,tuning,transliterated,motor garam hai,overheating,same,reported,active_duplicate,Transliterated heat.,none
+t08,tuning,en,motor not overheating,overheating,same,reported,none,Heat is explicitly negated.,active_duplicate
+t09,tuning,en,urgent vibration and noise,vibration noise,same,reported,active_duplicate,Urgency does not change similarity.,active_duplicate
+t10,tuning,en,something wrong,overheating,same,reported,none,Ambiguous symptom.,none
+h01,held_out,en,motor vibration,shaking motor,same,reported,active_duplicate,Vibration paraphrase.,active_duplicate
+h02,held_out,en,loud noise,unusual sound,same,assigned,active_duplicate,Noise paraphrase.,active_duplicate
+h03,held_out,en,conveyor stopped,conveyor not running,same,under_review,active_duplicate,Same stoppage.,active_duplicate
+h04,held_out,en,oil leakage,oil leak,same,reported,active_duplicate,Same oil leak.,active_duplicate
+h05,held_out,en,motor hot and vibrating,overheating vibration,same,reported,active_duplicate,Two symptoms.,active_duplicate
+h06,held_out,hi,मशीन में कंपन है,vibration,same,reported,active_duplicate,Hindi vibration.,active_duplicate
+h07,held_out,hi,मशीन से आवाज़ आती है,noise,same,assigned,active_duplicate,Hindi noise.,active_duplicate
+h08,held_out,hi,कन्वेयर बंद है,conveyor stopped,same,reported,active_duplicate,Hindi stoppage.,active_duplicate
+h09,held_out,hi,तेल रिस रहा है,oil leakage,same,reported,active_duplicate,Hindi leak.,active_duplicate
+h10,held_out,hi,मोटर गर्म और कंपन,overheating vibration,same,reported,active_duplicate,Hindi two symptoms.,active_duplicate
+h11,held_out,mr,मशीनमध्ये कंपन आहे,vibration,same,reported,active_duplicate,Marathi vibration.,active_duplicate
+h12,held_out,mr,मोठा आवाज येतो,noise,same,reported,active_duplicate,Marathi noise.,active_duplicate
+h13,held_out,mr,कन्वेयर थांबला आहे,conveyor stopped,same,reported,active_duplicate,Marathi stoppage.,active_duplicate
+h14,held_out,mr,तेल गळत आहे,oil leakage,same,reported,active_duplicate,Marathi leak.,active_duplicate
+h15,held_out,mr,मोटर गरम आहे,overheating,same,closed,historical_pattern,Historical heat.,historical_pattern
+h16,held_out,mixed,motor में vibration है,vibration,same,reported,active_duplicate,Mixed vibration.,active_duplicate
+h17,held_out,mixed,conveyor बंद आहे,conveyor stopped,same,resolved,historical_pattern,Historical mixed stoppage.,historical_pattern
+h18,held_out,transliterated,machine mein kampan hai,vibration,same,reported,active_duplicate,Transliterated vibration.,none
+h19,held_out,transliterated,machine se awaz aa rahi hai,noise,same,reported,active_duplicate,Transliterated noise.,none
+h20,held_out,transliterated,tel leak ho raha hai,oil leakage,same,reported,active_duplicate,Transliterated leak.,active_duplicate
+h21,held_out,en,urgent overheating,overheating,different,reported,none,Identical symptom on another machine.,none
+h22,held_out,hi,मशीन में कंपन,vibration,different,reported,none,Different machine.,none
+h23,held_out,mr,मोटर गरम,noise,same,reported,none,Heat differs from noise.,none
+h24,held_out,en,motor has no vibration,vibration,same,reported,none,Vibration negated.,active_duplicate
+h25,held_out,hi,मशीन गर्म नहीं है,overheating,same,reported,none,Heat negated.,active_duplicate
+h26,held_out,mr,आवाज नाही,noise,same,reported,none,Noise negated.,active_duplicate
+h27,held_out,en,machine problem,oil leak,same,reported,none,Ambiguous report.,none
+h28,held_out,en,urgent smoke and overheating,overheating,same,reported,active_duplicate,Shared heat; urgent report must continue.,active_duplicate
+h29,held_out,en,vibration and noise,vibration and noise,same,resolved,historical_pattern,Resolved recurrence.,historical_pattern
+h30,held_out,mixed,motor vibration और आवाज,vibration noise,different,resolved,none,Different machine historical case.,none

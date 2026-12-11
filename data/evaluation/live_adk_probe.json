@@ -1,0 +1,18 @@
+{
+  "configured_model": "gemini-3.1-flash-lite",
+  "mode": "live_synthetic_probe",
+  "model_requested_tool": true,
+  "adk_returned_tool_result": true,
+  "tool_result_matches_database": true,
+  "model_reflected_tool_result": true,
+  "structured_response_valid": true,
+  "source_references_valid": true,
+  "latency_ms": 7031,
+  "machine_valid": true,
+  "original_preserved": true,
+  "symptoms_valid": false,
+  "worker_memory_restricted": true,
+  "safe_duplicate_notice": true,
+  "advisory_and_confirmation": true,
+  "provider_status": "success"
+}

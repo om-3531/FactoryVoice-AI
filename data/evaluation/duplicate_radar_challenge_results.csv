@@ -1,0 +1,13 @@
+id,split,language,report,candidate,machine,status,expected,explanation,predicted
+c01,held_out,en,"There is no noise, but the motor is shaking",vibration,same,reported,active_duplicate,Affirmed shaking despite negated noise.,active_duplicate
+c02,held_out,en,not hot but loud noise,overheating,same,reported,none,Heat negated.,none
+c03,held_out,hi,कंपन नहीं हो रहा है,vibration,same,reported,none,Negated vibration.,none
+c04,held_out,mr,मोटर गरम नाही,overheating,same,reported,none,Negated heat.,none
+c05,held_out,transliterated,bahut awaaz aa rahi hai,noise,same,reported,active_duplicate,Transliterated noise.,active_duplicate
+c06,held_out,transliterated,bahut kampan hai,vibration,same,assigned,active_duplicate,Transliterated vibration.,active_duplicate
+c07,held_out,mixed,tel leak हो रहा है,oil leakage,same,resolved,historical_pattern,Past leak.,historical_pattern
+c08,held_out,en,possibly overheating,overheating,same,reported,none,Uncertain heat is not affirmed.,none
+c09,held_out,hi,मशीन बहुत गर्म है,overheating,different,reported,none,Different machine.,none
+c10,held_out,mr,यंत्र थांबले आहे,stopped,same,reported,active_duplicate,Marathi stoppage.,active_duplicate
+c11,held_out,en,urgent smoke near machine,overheating,same,reported,none,Smoke alone does not establish heat.,none
+c12,held_out,en,oil leak and vibration,vibration,same,reported,active_duplicate,One shared affirmed symptom.,active_duplicate
